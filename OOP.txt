@@ -1,0 +1,78 @@
+OOP
+---
+Class and object
+-----------------
+class is a group of elements having common properties and behaviours 
+object is an individual elements in the group of elements having physical properties and physical behaviours 
+
+2. class is virtual object is physical or real.
+
+
+3. class is virtual encapsulation of properties and behaviours.
+   Object us physical encapsulation of properties and behaviors
+
+4. class is generalization 
+object is specialization.
+
+5. class is blue print for Objects  
+   Object is instance of a class.
+
+class Structure in java
+------------------------
+a basic class in java has the following structure 
+
+//access modifier + class keyword + class name
+public class ClassName{
+fields(attributes/properties)
+// datatypes + variable name
+private datatype fieldName;
+
+//methods(behaviours/ operations)
+public returnType methodName(parameters){
+//method body
+//logic and operations
+}
+}
+
+member method of a class 
+-------------------------
+member methods are functions defined within a class that perform operations on the class data or provides certain functionality.
+they represent the behaviour of the Objects created from the class.
+
+types of members methods
+-------------------------
+1. Accessor Methods(Getters): return the values of primitive attribute.
+2. Mutator methods(Setters): modify the values of primitive attribute.
+3. Operations Methods: perform operations using the class attribute.
+4. static methods: belonging to the class rather than Objects.
+5. final Methods: cannot be overridden by subclass.
+6. abstract methods: methods without implementation(used in abstract classes).
+
+method structure
+----------------
+access Modifiers [static][final] returnType
+methodName(ParameetersList){
+//method body
+//logic and operations
+// return value; // if return type is not void.
+}
+
+creating Objects
+----------------
+ClassName objName=new ClassName();
+
+
+named BankAccount
+
+give what all the attributes required.
+
+accountholder
+accountNumber;
+balance;
+
+methods
+createAccount();
+deposit()
+>=500&&multiples of 100
+withdraw:- &&multiples of 100>=500 <accountbalance
+accountinfo()
